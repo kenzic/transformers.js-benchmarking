@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Locally prepared benchmark weights
+/public/benchmark-models/
